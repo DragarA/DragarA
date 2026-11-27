@@ -18,7 +18,7 @@ I pair a decade of backend systems rigor with **AI-native development workflows*
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
 | [**rider-app**](https://github.com/DragarA/rider-app) | AI-assisted motorcycle route planner for Slovenia with natural-language prompts, PostGIS gazetteer grounding, and empirical twistiness scoring | Hono · PostGIS · Drizzle · MapLibre GL JS · GraphHopper · OpenRouter / AI SDK |
-| [**fotomania**](https://github.com/DragarA/fotomania) | Photography gallery & client delivery platform with an auto-generated OpenAPI TypeScript SDK and spec-driven monorepo setup | Turborepo · NestJS · Drizzle · PostgreSQL · React · Vite · TanStack · Docker |
+| [**fotomania**](https://github.com/DragarA/fotomania) | Photography gallery & client delivery platform with an auto-generated OpenAPI TypeScript SDK ([Live Demo](https://dragara.github.io/fotomania/#/catalogues)) | Turborepo · NestJS · Drizzle · PostgreSQL · React · Vite · TanStack · Docker |
 | [**scheduler**](https://github.com/DragarA/scheduler) | Multi-service appointment booking & scheduling platform with state-machine validation and generated SDK | Turborepo · NestJS · Next.js · Prisma · Clerk · shadcn/ui · Jest |
 | [**link-router**](https://github.com/DragarA/link-router) | Native macOS menu-bar default-browser router that opens links in the right browser profile and unwraps tracking redirects | Swift 6 · AppKit · SwiftUI · SwiftPM |
 | [**riding-tracker**](https://github.com/DragarA/riding-tracker) | Ranch web app for tracking riding lessons, boarding fees, expenses, and monthly billing ([Live Demo](https://riding-tracker.vercel.app/demo)) | Next.js 16 · React 19 · Prisma 7 · PostgreSQL · NextAuth · Zod |
