@@ -2,7 +2,7 @@
 
 **Full Stack & Lead Backend Engineer** based in Slovenia (Remote / Hybrid) with **10 years of production experience** — from scaling multi-tenant AWS & PostgreSQL backends (2,000+ clinics, millions of daily requests) and enterprise C# / ASP.NET Core systems to shipping end-to-end **TypeScript full-stack products accelerated by AI tooling**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.anzedragar.com-111827?style=flat-square)](https://portfolio.anzedragar.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anzedragar.com-111827?style=flat-square)](https://anzedragar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-An%C5%BEe%20Dragar-0A66C2?style=flat-square)](https://www.linkedin.com/in/anze-dragar-044a59b0)
 
 ### How I Build (Full Stack + AI Tooling)
